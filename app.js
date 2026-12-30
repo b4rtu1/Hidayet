@@ -2,8 +2,9 @@ const API='https://api.alquran.cloud/v1';
 const $=s=>document.querySelector(s);let prayerData=null,coords=null,countdownTimer=null,currentSurah=1,tafsirEditionPromise=null,loadedAyahs=[],currentAudioIndex=-1;
 const prayerNames={Fajr:'İmsak',Sunrise:'Güneş',Dhuhr:'Öğle',Asr:'İkindi',Maghrib:'Akşam',Isha:'Yatsı'};
 function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),5000)}
-function showView(name){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active-page'));$('#'+name+'Page').classList.add('active-page');document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.view===name));if(name==='quran'&&$('#surahSelect').options.length<2)loadSurahList();window.scrollTo({top:0,behavior:'smooth'})}
+function showView(name){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active-page'));$('#'+name+'Page').classList.add('active-page');document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('#backButton').hidden=name==='home';if(name==='quran'&&$('#surahSelect').options.length<2)loadSurahList();window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.goto)));
+$('#backButton').addEventListener('click',()=>showView('home'));
 $('#dateLabel').textContent=new Intl.DateTimeFormat('tr-TR',{weekday:'long',day:'numeric',month:'long'}).format(new Date());
 async function json(url){const r=await fetch(url);if(!r.ok)throw new Error('Servis yanıt vermedi');const j=await r.json();if(j.code&&j.code!==200)throw new Error(j.status||'Veri alınamadı');return j.data}
 async function getTurkishTafsirEdition(){if(!tafsirEditionPromise)tafsirEditionPromise=json(`${API}/edition/type/tafsir`).then(list=>list.find(x=>x.language==='tr')?.identifier||null).catch(()=>null);return tafsirEditionPromise}
