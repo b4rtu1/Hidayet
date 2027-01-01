@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hidayet-shell-v29';
+const CACHE_NAME = 'hidayet-shell-v30';
 const APP_FILES = ['./', './index.html', './style.css', './flags.css', './app.js', './greeting.js', './greeting.ogg', './logo.svg', './logo-192.png', './logo-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {

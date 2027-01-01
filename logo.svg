@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#477661"/><stop offset="1" stop-color="#244b3d"/></linearGradient>
-  </defs>
-  <rect width="256" height="256" rx="62" fill="url(#g)"/>
-  <circle cx="128" cy="128" r="82" fill="none" stroke="#d8c28d" stroke-width="2" opacity=".8"/>
-  <circle cx="128" cy="128" r="72" fill="none" stroke="#d8c28d" stroke-width="1" opacity=".28"/>
-  <path d="M128 54 138 91 174 73 156 109 194 128 156 147 174 183 138 165 128 202 118 165 82 183 100 147 62 128 100 109 82 73 118 91Z" fill="#d8c28d" opacity=".13"/>
-  <path d="M128 68 137 105 165 82 151 114 184 128 151 142 165 174 137 151 128 188 119 151 91 174 105 142 72 128 105 114 91 82 119 105Z" fill="none" stroke="#d8c28d" stroke-width="2.3" stroke-linejoin="round"/>
-  <circle cx="128" cy="128" r="40" fill="#315c4e" stroke="#d8c28d" stroke-width="2"/>
-  <text x="128" y="147" text-anchor="middle" font-family="Georgia,serif" font-size="49" fill="#f7f3e6">ه</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Hidayet Kaaba Logo">
+  <rect width="120" height="120" rx="34" fill="#315c4e"/>
+  <!-- Subtle halo arch -->
+  <path d="M28 84 A32 32 0 1 1 92 84" fill="none" stroke="#dcc38b" stroke-opacity=".28" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Kaaba isometric faces -->
+  <polygon points="60,26 89,40 60,54 31,40" fill="#23302c"/>
+  <polygon points="31,40 60,54 60,92 31,78" fill="#18221f"/>
+  <polygon points="60,54 89,40 89,78 60,92" fill="#101715"/>
+  <!-- Gold Kiswah band -->
+  <polygon points="31,52 60,66 60,72 31,58" fill="#dcc38b"/>
+  <polygon points="60,66 89,52 89,58 60,72" fill="#f3e5c3"/>
+  <!-- Subtle door accent -->
+  <polygon points="67,72 74,68.5 74,85 67,88.5" fill="#dcc38b" fill-opacity=".9"/>
 </svg>
