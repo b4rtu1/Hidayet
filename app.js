@@ -40,7 +40,8 @@ const RECITERS=[
   {id:'ar.abdullahbasfar',name:'Abdullah Basfar',note:'Mescid-i Haram',bitrate:192},
   {id:'everyayah.dussary',name:'Yasser Al-Dosari',note:'Kâbe İmamı',everyayah:'Yasser_Ad-Dussary_128kbps'},
   {id:'ar.ahmedajamy',name:'Ahmed Al-Ajmy',note:'Tilavet',bitrate:128},
-  {id:'everyayah.mustafaismail',name:'Mustafa Ismail',note:'Mısır / Klasik',everyayah:'Mustafa_Ismail_48kbps'}
+  {id:'everyayah.mustafaismail',name:'Mustafa Ismail',note:'Mısır / Klasik',everyayah:'Mustafa_Ismail_48kbps'},
+  {id:'everyayah.ahmedneana',name:'Ahmad Nuaina',note:'Mısır / Klasik',everyayah:'Ahmed_Neana_128kbps'}
 ];
 function getAudioUrl(rec,ayah){if(rec.everyayah){const s=String(currentSurah).padStart(3,'0'),a=String(ayah.numberInSurah).padStart(3,'0');return`https://everyayah.com/data/${rec.everyayah}/${s}${a}.mp3`}return`https://cdn.islamic.network/quran/audio/${rec.bitrate}/${rec.id}/${ayah.number}.mp3`}
 let currentReciterId=localStorage.getItem('hidayet-reciter')||'ar.alafasy';
