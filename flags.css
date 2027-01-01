@@ -13,4 +13,14 @@
 .flag-pal-layer{opacity:.52}
 html[dir="rtl"] .home-flags{left:0;right:246px}
 @media(max-width:1000px){.home-flags{left:210px;height:190px}html[dir="rtl"] .home-flags{left:0;right:210px}}
-@media(max-width:700px){.home-flags,html[dir="rtl"] .home-flags{left:0;right:0;height:165px}.flag-layer{opacity:.38}.flag-pal-layer{opacity:.48}}
+.mobile-menu-backdrop{display:none}
+@media(max-width:700px){
+  .home-flags,html[dir="rtl"] .home-flags{left:0;right:0;height:165px}
+  .flag-layer{opacity:.38}
+  .flag-pal-layer{opacity:.48}
+  .mobile-brand{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+  .sidebar{display:flex;z-index:30;width:246px;transform:translateX(-105%);transition:transform .25s ease;box-shadow:8px 0 32px rgba(20,38,30,.14)}
+  html[dir="rtl"] .sidebar{transform:translateX(105%)}
+  .sidebar.mobile-open,html[dir="rtl"] .sidebar.mobile-open{transform:translateX(0)}
+  .mobile-menu-backdrop.open{display:block;position:fixed;inset:0;z-index:25;background:rgba(20,38,30,.28);backdrop-filter:blur(2px)}
+}
