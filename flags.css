@@ -1,20 +1,11 @@
-.app-shell{position:relative;isolation:isolate}
-.home-flags{position:fixed;inset:0 0 0 246px;z-index:0;overflow:hidden;pointer-events:none;opacity:0;animation:flags-appear 1.2s ease .1s forwards}
-.sidebar{z-index:2;background:rgba(255,255,255,.65);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.main-content{position:relative;z-index:1}
-.topbar{border-bottom-color:rgba(233,236,231,.45)}
-.daily-card,.feature-card,.date-chip,.ayah-card,.prayer-row,.compass-card,.qibla-info,.settings-card,.loading-state,.page-back,.settings-shortcut,.select-wrap select,.outline-button{background:rgba(255,255,255,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(231,235,228,.55)}
-.prayer-row.current{background:rgba(242,246,241,.52)}
-.note-banner{background:rgba(237,242,235,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.prayer-card,.prayer-summary{background:rgba(49,92,78,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.home-flag-canvas{position:absolute;inset:-4%;width:108%;height:108%;display:block}
-.flag-layer{transform-box:fill-box;transform-origin:center;opacity:.32;will-change:transform}
-.flag-east-layer{animation:flag-drift-east 18s ease-in-out infinite alternate}
-.flag-pal-layer{animation:flag-drift-pal 20s ease-in-out infinite alternate}
-@keyframes flags-appear{from{opacity:0}to{opacity:1}}
-@keyframes flag-drift-east{0%{transform:translate3d(-12px,-8px,0) scale(1.03)}50%{transform:translate3d(18px,10px,0) scale(1.06)}100%{transform:translate3d(-6px,14px,0) scale(1.04)}}
-@keyframes flag-drift-pal{0%{transform:translate3d(12px,8px,0) scale(1.04)}50%{transform:translate3d(-18px,-10px,0) scale(1.07)}100%{transform:translate3d(6px,-12px,0) scale(1.03)}}
-html[dir="rtl"] .home-flags{inset:0 246px 0 0}
-@media(max-width:1000px){.home-flags{inset:0 0 0 210px}html[dir="rtl"] .home-flags{inset:0 210px 0 0}}
-@media(max-width:700px){.home-flags,html[dir="rtl"] .home-flags{inset:0}.home-flag-canvas{inset:-6%;width:112%;height:112%}.flag-layer{opacity:.28}}
-@media(prefers-reduced-motion:reduce){.home-flags{animation:none;opacity:1}.flag-east-layer,.flag-pal-layer{animation:none}}
+/* Return to clean opaque white design & hide full-screen wavy flags */
+.home-flags{display:none!important}
+.sidebar{background:#fff}
+.daily-card,.feature-card,.date-chip,.ayah-card,.prayer-row,.compass-card,.qibla-info,.settings-card,.loading-state,.page-back,.settings-shortcut,.select-wrap select,.outline-button{background:#fff;border-color:var(--line)}
+.prayer-row.current{background:#f2f6f1;border-color:#afc7b4}
+.note-banner{background:#edf2eb}
+.prayer-card,.prayer-summary{background:#315c4e;position:relative;overflow:hidden}
+/* Symmetrical top ribbon: East Turkestan (left) & Palestine (right) */
+.prayer-card::before,.prayer-summary::before{content:'';position:absolute;top:0;left:0;right:0;height:8px;z-index:2;background:linear-gradient(90deg,#0099d8 0%,#0099d8 44%,#fff 48%,#fff 52%,#e43135 56%,#e43135 64%,#141414 64%,#141414 76%,#fff 76%,#fff 88%,#159447 88%,#159447 100%);pointer-events:none}
+.prayer-summary{padding-top:28px}
+.prayer-card{padding-top:28px}
