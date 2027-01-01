@@ -1,3 +1,15 @@
 Hidayet.exe
 HidayetLauncher.cs
 logo.ico
+android/.gradle/
+android/local.properties
+android/**/build/
+android/sdk/
+android/tooling/
+android/keystore.properties
+android/upload-key.jks
+android/upload-key-credentials.txt
+android/.android-user-home/
+android/.gradle-user-home/
+android/.knownPackages
+android/store-assets/edge-profile/
