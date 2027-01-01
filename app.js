@@ -38,10 +38,10 @@ const RECITERS=[
   {id:'ar.mahermuaiqly',name:'Maher Al-Muaiqly',note:'Kâbe İmamı',bitrate:128},
   {id:'ar.hanirifai',name:'Hani Ar-Rifai',note:'Mescid-i Haram',bitrate:192},
   {id:'ar.abdullahbasfar',name:'Abdullah Basfar',note:'Mescid-i Haram',bitrate:192},
-  {id:'everyayah.dussary',name:'Yasser Al-Dosari',note:'Kâbe İmamı',everyayah:'Dussary_128kbps'},
+  {id:'everyayah.dussary',name:'Yasser Al-Dosari',note:'Kâbe İmamı',everyayah:'Yasser_Ad-Dussary_128kbps'},
   {id:'ar.ahmedajamy',name:'Ahmed Al-Ajmy',note:'Tilavet',bitrate:128}
 ];
-function getAudioUrl(rec,ayah){if(rec.everyayah){const s=String(currentSurah).padStart(3,'0'),a=String(ayah.numberInSurah).padStart(3,'0');return`https://www.everyayah.com/data/${rec.everyayah}/${s}${a}.mp3`}return`https://cdn.islamic.network/quran/audio/${rec.bitrate}/${rec.id}/${ayah.number}.mp3`}
+function getAudioUrl(rec,ayah){if(rec.everyayah){const s=String(currentSurah).padStart(3,'0'),a=String(ayah.numberInSurah).padStart(3,'0');return`https://everyayah.com/data/${rec.everyayah}/${s}${a}.mp3`}return`https://cdn.islamic.network/quran/audio/${rec.bitrate}/${rec.id}/${ayah.number}.mp3`}
 let currentReciterId=localStorage.getItem('hidayet-reciter')||'ar.alafasy';
 function getCurrentReciter(){return RECITERS.find(r=>r.id===currentReciterId)||RECITERS[0]}
 function renderReciterOptions(){const wrap=$('#reciterOptions');if(!wrap)return;wrap.innerHTML=RECITERS.map(r=>`<button type="button" class="language-option${r.id===currentReciterId?' selected':''}" data-reciter="${r.id}"><span class="language-native">${r.name}</span><span class="language-english">${r.note}</span></button>`).join('');wrap.querySelectorAll('[data-reciter]').forEach(btn=>btn.addEventListener('click',()=>{currentReciterId=btn.dataset.reciter;localStorage.setItem('hidayet-reciter',currentReciterId);renderReciterOptions();const rec=getCurrentReciter();if($('#audioSubtitle'))$('#audioSubtitle').textContent=`${rec.name} · ${t('Hazır kayıt')}`;if(!$('#audioDock').hidden&&currentAudioIndex>=0&&!audio.paused)playAyah(currentAudioIndex);toast(rec.name)}))}
