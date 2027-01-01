@@ -19,8 +19,8 @@ html[dir="rtl"] .home-flags{left:0;right:246px}
   .flag-layer{opacity:.38}
   .flag-pal-layer{opacity:.48}
   .mobile-brand{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
-  .sidebar{display:flex;z-index:30;width:246px;transform:translateX(-105%);transition:transform .25s ease;box-shadow:8px 0 32px rgba(20,38,30,.14)}
-  html[dir="rtl"] .sidebar{transform:translateX(105%)}
-  .sidebar.mobile-open,html[dir="rtl"] .sidebar.mobile-open{transform:translateX(0)}
-  .mobile-menu-backdrop.open{display:block;position:fixed;inset:0;z-index:25;background:rgba(20,38,30,.28);backdrop-filter:blur(2px)}
+  .sidebar{display:flex!important;position:fixed!important;top:0!important;bottom:0!important;left:0!important;right:auto!important;z-index:999!important;width:246px!important;transform:translateX(-110%);transition:transform .25s ease;box-shadow:8px 0 32px rgba(20,38,30,.18)}
+  html[dir="rtl"] .sidebar{left:auto!important;right:0!important;transform:translateX(110%)}
+  .sidebar.mobile-open,html[dir="rtl"] .sidebar.mobile-open{transform:translateX(0)!important}
+  .mobile-menu-backdrop.open{display:block!important;position:fixed!important;inset:0!important;z-index:998!important;background:rgba(20,38,30,.32);backdrop-filter:blur(2px)}
 }
