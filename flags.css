@@ -7,9 +7,10 @@
 .prayer-card,.prayer-summary{background:#315c4e}
 
 /* Symmetrical East Turkestan (left) & Palestine (right) in the top background space */
-.home-flags{display:block!important;position:fixed;top:0;left:246px;right:0;height:210px;z-index:0;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.65) 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.65) 55%,transparent 100%)}
+.home-flags{display:block!important;position:fixed;top:0;left:246px;right:0;height:210px;z-index:0;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.85) 68%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.85) 68%,transparent 100%)}
 .home-flag-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.flag-layer{opacity:.28}
+.flag-layer{opacity:.42}
+.flag-pal-layer{opacity:.52}
 html[dir="rtl"] .home-flags{left:0;right:246px}
 @media(max-width:1000px){.home-flags{left:210px;height:190px}html[dir="rtl"] .home-flags{left:0;right:210px}}
-@media(max-width:700px){.home-flags,html[dir="rtl"] .home-flags{left:0;right:0;height:165px}.flag-layer{opacity:.24}}
+@media(max-width:700px){.home-flags,html[dir="rtl"] .home-flags{left:0;right:0;height:165px}.flag-layer{opacity:.38}.flag-pal-layer{opacity:.48}}
