@@ -14,6 +14,11 @@
 html[dir="rtl"] .home-flags{left:0;right:246px}
 @media(max-width:1000px){.home-flags{left:210px;height:190px}html[dir="rtl"] .home-flags{left:0;right:210px}}
 .mobile-menu-backdrop{display:none}
+.vav-elif{position:relative;display:inline-flex;align-items:center;justify-content:center;font-family:Amiri,serif;line-height:1}
+.vav-elif .ve-elif{position:absolute;transform:translate(-3px,-2px) scale(1.06);opacity:.95}
+.vav-elif .ve-vav{position:relative;transform:translate(3px,2px) scale(.92)}
+.dialog-mark.vav-elif .ve-elif{transform:translate(-5px,-3px) scale(1.06)}
+.dialog-mark.vav-elif .ve-vav{transform:translate(4px,3px) scale(.92)}
 @media(max-width:700px){
   .home-flags,html[dir="rtl"] .home-flags{left:0;right:0;height:165px}
   .flag-layer{opacity:.38}
