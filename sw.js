@@ -1,5 +1,5 @@
-const CACHE_NAME = 'hidayet-shell-v8';
-const APP_FILES = ['./', './index.html', './style.css', './app.js', './greeting.js', './greeting.ogg', './logo.svg', './logo-192.png', './logo-512.png', './manifest.webmanifest'];
+const CACHE_NAME = 'hidayet-shell-v9';
+const APP_FILES = ['./', './index.html', './style.css', './flags.css', './app.js', './greeting.js', './greeting.ogg', './logo.svg', './logo-192.png', './logo-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
