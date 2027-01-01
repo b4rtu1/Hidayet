@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Hidayet Vav Elif Logo">
+  <rect width="120" height="120" rx="34" fill="#315c4e"/>
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#477661"/><stop offset="1" stop-color="#244b3d"/></linearGradient>
+    <linearGradient id="veGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9f5e9"/>
+      <stop offset="100%" stop-color="#dcc38b"/>
+    </linearGradient>
   </defs>
-  <rect width="256" height="256" rx="62" fill="url(#g)"/>
-  <circle cx="128" cy="128" r="82" fill="none" stroke="#d8c28d" stroke-width="2" opacity=".8"/>
-  <circle cx="128" cy="128" r="72" fill="none" stroke="#d8c28d" stroke-width="1" opacity=".28"/>
-  <path d="M128 54 138 91 174 73 156 109 194 128 156 147 174 183 138 165 128 202 118 165 82 183 100 147 62 128 100 109 82 73 118 91Z" fill="#d8c28d" opacity=".13"/>
-  <path d="M128 68 137 105 165 82 151 114 184 128 151 142 165 174 137 151 128 188 119 151 91 174 105 142 72 128 105 114 91 82 119 105Z" fill="none" stroke="#d8c28d" stroke-width="2.3" stroke-linejoin="round"/>
-  <circle cx="128" cy="128" r="40" fill="#315c4e" stroke="#d8c28d" stroke-width="2"/>
-  <text x="128" y="147" text-anchor="middle" font-family="Georgia,serif" font-size="49" fill="#f7f3e6">ه</text>
+  <!-- Elif rising gracefully -->
+  <path d="M47 22 C49 20, 52 21, 53 24 C53 46, 52 68, 50 92 C49 95, 46 96, 44 93 C45 68, 46 46, 47 22 Z" fill="url(#veGold)"/>
+  <!-- Vav curving softly around and intertwined with Elif -->
+  <path d="M68 38 C79 38, 86 47, 84 58 C82 69, 73 74, 63 72 C62 84, 54 96, 40 98 C35 98, 33 94, 37 91 C47 89, 54 81, 56 71 C51 67, 49 60, 51 52 C53 43, 60 38, 68 38 Z M67 47 C62 47, 58 51, 58 56 C58 61, 61 65, 67 65 C73 65, 76 61, 76 56 C76 51, 72 47, 67 47 Z" fill="#f9f5e9"/>
 </svg>
