@@ -10,7 +10,7 @@ Sakin ve duyarlı bir İslami günlük kullanım arayüzü. Kur’an metni ve Di
 
 - Arapça Kur’an metni: `quran-uthmani` edition.
 - Türkçe meal: `tr.diyanet` edition.
-- Sesli tilavet: Mishary Alafasy’nin önceden kaydedilmiş ayet MP3’leri AlQuran Cloud CDN üzerinden oynatılır; uygulama ses üretmez.
+- Sesli tilavet: Mescid-i Haram İmamları'nın önceden kaydedilmiş ayet MP3’leri AlQuran Cloud CDN üzerinden oynatılır; uygulama ses üretmez.
 - Tefsir: API kataloğunda Türkçe edition varsa sure ekranında gösterilir; bulunamazsa uygulama bunu açıkça belirtir.
 - Namaz vakitleri: AlAdhan API, Diyanet Türkiye yöntemi (method 13).
 - Kıble açısı: konum koordinatlarından Kâbe koordinatlarına doğru hesaplanır.
