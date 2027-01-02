@@ -175,7 +175,8 @@ public final class MainActivity extends Activity {
             scheduleAlert(2201, sunrise, -30, "Keraate 30 dk kaldı", "Güneş doğmasına 30 dakika kaldı (" + sunrise + ").");
             scheduleAlert(2202, dhuhr, -30, "Keraate 30 dk kaldı", "Öğle vaktine / zeval keraatine 30 dakika kaldı (" + dhuhr + ").");
             scheduleAlert(2203, maghrib, -30, "Keraate 30 dk kaldı", "Akşam vaktine 30 dakika kaldı (" + maghrib + ").");
-        } catch (Exception ignored) {
+        } catch (Exception e) {
+            android.util.Log.e("HidayetNotif", "Failed to handle prayer times", e);
         }
     }
 
