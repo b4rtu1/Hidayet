@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hidayet-shell-v38';
+const CACHE_NAME = 'hidayet-shell-v39';
 const APP_FILES = ['./', './index.html', './style.css', './flags.css', './app.js', './greeting.js', './greeting.ogg', './logo.svg', './logo-asma.png', './logo-192.png', './logo-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
@@ -12,8 +12,13 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
-  event.respondWith(caches.match(request).then(cached => cached || fetch(request).then(response => {
-    if (response.ok) caches.open(CACHE_NAME).then(cache => cache.put(request, response.clone()));
-    return response;
-  })));
+  event.respondWith(
+    fetch(request).then(response => {
+      if (response.ok) {
+        const clone = response.clone();
+        caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+      }
+      return response;
+    }).catch(() => caches.match(request))
+  );
 });
